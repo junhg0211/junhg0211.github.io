@@ -49,6 +49,7 @@ title: 블로그
 - Galaxy Z Flip 4
 - iPad Air (4th Gen)
 - Apple Pencil (2nd Gen)
+- Apple Watch Series 10
 - Apple AirPods Max (1st Gen)
 - Scarlett Solo 1st Gen
 - SONY MDR-7506
