@@ -3,9 +3,9 @@ date: "2026-11-30T21:55:21+09:00"
 title: "2026년 11월의 인물: 친누나"
 categories:
   - 이번 달의 인물
-draft: true
+draft: false
 build:
-  list: always
+  list: never
 ---
 
 {{< toc >}}
