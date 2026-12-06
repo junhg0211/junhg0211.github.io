@@ -5,7 +5,7 @@ categories:
   - 이번 달의 인물
 draft: false
 build:
-  list: never
+  list: always
 ---
 
 {{< toc >}}
