@@ -1,11 +1,11 @@
 ---
-date: "2026-12-24T19:01:30+09:00"
+date: "2026-12-31T19:01:30+09:00"
 title: "2026년 12월의 인물: 이다음"
 categories:
   - 이번 달의 인물
 draft: false
 build:
-  list: never
+  list: always
 ---
 
 {{< toc >}}
