@@ -38,18 +38,20 @@ title: 블로그
 
 ### 장비 목록
 
-- Mac mini (M2, 2023)
-- MacBook Pro 15' (2017)
-- HHKB Professional HYBRID Type-S
-- Logitech MX Master 3S White
-- Apple Magic Trackpad 2 (Lightning to USB-C Cable)
-- LG 32UK550 (3840x2160, 60Hz)
-- 한성컴퓨터 TFG24F14P2 (1920x1080, 144Hz)
-- iPhone 17 Seige
-- Galaxy Z Flip 4
-- iPad Air (4th Gen)
-- Apple Pencil (2nd Gen)
-- Apple Watch Series 10
-- Apple AirPods Max (1st Gen)
-- Scarlett Solo 1st Gen
-- SONY MDR-7506
+- 고정
+  - Mac mini (M2, 2023)
+  - MacBook Pro 15' (2017)
+  - HHKB Professional HYBRID Type-S
+  - Logitech MX Master 3S White
+  - Apple Magic Trackpad 2 (Lightning to USB-C Cable)
+  - LG 32UK550 (3840x2160, 60Hz)
+  - 한성컴퓨터 TFG24F14P2 (1920x1080, 144Hz)
+  - Scarlett Solo 1st Gen
+  - SONY MDR-7506
+- 휴대
+  - iPhone 17 Seige
+  - Galaxy Z Flip 4
+  - iPad Air (4th Gen)
+  - Apple Pencil (2nd Gen)
+  - Apple Watch Series 10
+  - Apple AirPods Max (1st Gen)
