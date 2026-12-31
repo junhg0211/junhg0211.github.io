@@ -47,7 +47,7 @@
 
   function readFont() {
     const font = readCookie(fontCookieName);
-    return fonts.includes(font) ? font : "serif";
+    return fonts.includes(font) ? font : "sans";
   }
 
   function saveFont(font) {
@@ -151,5 +151,19 @@
         }
       }
     });
+
+    // MathJax
+    window.MathJax = {
+      startup: {
+        ready() {
+          const { SpeechExplorer } = MathJax._.a11y.explorer.KeyExplorer;
+          SpeechExplorer.prototype.AddEvents = function () {
+            this.RemoveEvents();
+          };
+
+          MathJax.startup.defaultReady();
+        },
+      },
+    };
   });
 })();
