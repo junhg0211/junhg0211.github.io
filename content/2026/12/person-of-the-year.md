@@ -3,7 +3,7 @@ date: "2026-12-31T19:06:53+09:00"
 title: "2026년의 인물: ChatGPT"
 categories:
   - 올해의 인물
-draft: true
+draft: false
 build:
   list: always
 ---
